@@ -1,7 +1,7 @@
-# FTL Extension
+# FTL Snippets
 A bundle of FreeMarker functions, macros and regular expressions.  
 Everything becomes available with a single command.  
-`<@(_variables["FTL Extension"]?interpret) />`
+`<@(_variables["FTL Snippets"]?interpret) />`
 
 ### Quick navigation
 
@@ -31,23 +31,23 @@ Everything becomes available with a single command.
 
 # How it's used
 1. Add a Variable Assignment step.
-2. Name the variable `FTL Extension`
+2. Name the variable `FTL Snippets`
 3. Set **Type of variable** to `Text (new value replaces existing value)`
 4. Copy and paste the ftl code into **Value** body.  
 <b>For example...</b>  
 **Step 1: Assign new value to variable**  
-Variable name `FTL Extension`  
+Variable name `FTL Snippets`  
 Type of variable `Text (new value replaces existing value)`  
 Value: `Copy the FTL functions/macros and insert.`<sup>Separate each function/macro on a new line.</sup>  
 *Recommended: Use the* `Copy file contents` *button to ensure that you always copy all of the code.*  
 ![Copying FTL code.jpg](/_files/Copying%20FTL%20code.jpg)
 
 
-5. Use `<@(_variables["FTL Extension"]?interpret) />` in a field to load in the stored procedures.  
-    <small>For TOPdesk Automated Actions, each field within a step is its own local environment. To use any of the stored procedures you will have to use `<@(_variables["FTL Extension"]?interpret) />` in the specific field where you need to use them.</small>  
+5. Use `<@(_variables["FTL Snippets"]?interpret) />` in a field to load in the stored procedures.  
+    <small>For TOPdesk Automated Actions, each field within a step is its own local environment. To use any of the stored procedures you will have to use `<@(_variables["FTL Snippets"]?interpret) />` in the specific field where you need to use them.</small>  
 
 
 # FAQ
 1. Will this clutter the execution logs?
     - No, this will not clutter the execution log, as they are all stored procedures.  
-        It is recommended though to uncheck the `[ ] Log new value`, for the variable `FTL Extension`.
+        It is recommended though to uncheck the `[ ] Log new value`, for the variable `FTL Snippets`.

@@ -1,4 +1,4 @@
-# FTL Extension - Functions
+# FTL Snippets - Functions
 ### [addToDatetime](/Functions/addToDatetime/)
 This is a package of functions with intuitive naming to add *(or subtract)* years, months, days, hours, minutes, or seconds to any given date, time, or datetime value.
 

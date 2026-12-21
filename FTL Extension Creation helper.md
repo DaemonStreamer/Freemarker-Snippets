@@ -1,11 +1,11 @@
 Variable name:
 ```
-FTL Extension
+FTL Snippets
 ```
 
 Initate syntax
 ```
-<@(_variables["FTL Extension"]?interpret) />
+<@(_variables["FTL Snippets"]?interpret) />
 ```
 
 ### [Functions](/Functions/)

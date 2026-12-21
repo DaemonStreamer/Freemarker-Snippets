@@ -1,4 +1,4 @@
-# FTL Extension - Macros
+# FTL Snippets - Macros
 
 
 ### [convertToJson](/Macros/convertToJson/)
